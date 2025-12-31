@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="OtakuDeveloper - Code by Day, Otaku by Night. Cyberpunk-inspired developer portfolio.">
+    <title>OtakuDeveloper | Code by Day. Otaku by Night.</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;500;700&family=Inter:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="dark-theme">
+    <!-- Custom Cursor -->
+    <div id="cursor"></div>
+    <div id="cursor-blur"></div>
+
+    <!-- Background Canvas -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Header / Nav -->
+    <header>
+        <nav class="container">
+            <div class="logo">
+                <span class="neon-text-cyan">Otaku</span><span class="neon-text-purple">Dev</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#hero" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#otaku-zone">Otaku Zone</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <h2 class="glitch" data-text="WELCOME TO THE NET">WELCOME TO THE NET</h2>
+                    <h1><span class="typing"></span></h1>
+                    <p class="hero-tagline">“Code by Day. Otaku by Night.”</p>
+                    <div class="hero-btns">
+                        <a href="#projects" class="btn btn-primary neon-border-cyan">View My Work</a>
+                        <a href="#contact" class="btn btn-secondary neon-border-purple">Connect</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="avatar-container">
+                        <img src="images/avatar.png" alt="OtakuDeveloper Avatar" id="avatar-img">
+                        <div class="avatar-glow"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <div class="mouse"></div>
+                <span>Scroll Down</span>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section section-padding">
+            <div class="container grid">
+                <div class="about-text" data-aos="fade-right">
+                    <h2 class="section-title"><span class="neon-text-cyan">></span> About_Me</h2>
+                    <p>I am a Full-Stack Developer with a deep-rooted passion for both <span
+                            class="highlight cyan">Cutting-Edge Tech</span> and <span class="highlight purple">Anime
+                            Culture</span>. My journey started in the neon-lit depths of IDEs, fueled by late-night
+                        binge-watching of classic cyberpunk series.</p>
+                    <p>Building high-performance applications while keeping the soul of a fan alive. I believe code
+                        should be as expressive and dynamic as a well-animated fight sequence.</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-num neon-text-cyan">3+</span>
+                            <span class="stat-label">Years XP</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-num neon-text-purple">50+</span>
+                            <span class="stat-label">Episodes/Week</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-graphic" data-aos="fade-left">
+                    <div class="cyber-box">
+                        <div class="box-inner">
+                            <p class="code-snippet">
+                                <span class="keyword">const</span> <span class="variable">developer</span> = {<br>
+                                &nbsp;&nbsp;name: <span class="string">'OtakuDev'</span>,<br>
+                                &nbsp;&nbsp;level: <span class="number">99</span>,<br>
+                                &nbsp;&nbsp;skills: [<span class="string">'JS'</span>, <span
+                                    class="string">'React'</span>, <span class="string">'Node'</span>],<br>
+                                &nbsp;&nbsp;favoriteAnime: <span class="string">'Evangelion'</span><br>
+                                };
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section section-padding">
+            <div class="container">
+                <h2 class="section-title text-center"><span class="neon-text-purple">></span> Tech_Stack</h2>
+                <div class="skills-grid">
+                    <div class="skill-card" data-aos="flip-up">
+                        <i class="fab fa-html5 skill-icon cyan"></i>
+                        <h3>HTML5</h3>
+                        <div class="skill-bar">
+                            <div class="progress cyan" style="width: 95%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-card" data-aos="flip-up" data-aos-delay="100">
+                        <i class="fab fa-css3-alt skill-icon purple"></i>
+                        <h3>CSS3</h3>
+                        <div class="skill-bar">
+                            <div class="progress purple" style="width: 90%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-card" data-aos="flip-up" data-aos-delay="200">
+                        <i class="fab fa-js skill-icon cyan"></i>
+                        <h3>JavaScript</h3>
+                        <div class="skill-bar">
+                            <div class="progress cyan" style="width: 85%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section section-padding">
+            <div class="container">
+                <h2 class="section-title"><span class="neon-text-cyan">></span> Recent_Missions</h2>
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card" data-aos="fade-up">
+                        <div class="project-img">
+                            <img src="images/p1.png" alt="Project 1">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="#"><i class="fab fa-github"></i></a>
+                                    <a href="#"><i class="fas fa-external-link-alt"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>CyberDash Interface</h3>
+                            <p>A futuristic dashboard for managing IoT devices in a cyberpunk home setup.</p>
+                            <div class="tags">
+                                <span>React</span>
+                                <span>Three.js</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Project 2 -->
+                    <div class="project-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="project-img">
+                            <img src="images/p2.png" alt="Project 2">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="#"><i class="fab fa-github"></i></a>
+                                    <a href="#"><i class="fas fa-external-link-alt"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>AniStream API</h3>
+                            <p>High-performance anime streaming metadata aggregator with GraphQL.</p>
+                            <div class="tags">
+                                <span>Node.js</span>
+                                <span>GraphQL</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Otaku Zone -->
+        <section id="otaku-zone" class="otaku-section section-padding">
+            <div class="container">
+                <h2 class="section-title text-center"><span class="neon-text-purple">></span> Otaku_Zone</h2>
+                <div class="otaku-grid">
+                    <div class="otaku-card" data-aos="zoom-in">
+                        <div class="otaku-header">
+                            <i class="fas fa-play-circle"></i>
+                            <h3>Now Watching</h3>
+                        </div>
+                        <div class="otaku-content">
+                            <p class="anime-title">Chainsaw Man (Season 2)</p>
+                            <div class="anime-progress">
+                                <span>Ep 8/12</span>
+                                <div class="bar">
+                                    <div class="fill" style="width: 66%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="otaku-card" data-aos="zoom-in" data-aos-delay="100">
+                        <div class="otaku-header">
+                            <i class="fas fa-heart"></i>
+                            <h3>Top Favorites</h3>
+                        </div>
+                        <ul class="fav-list">
+                            <li>Neo Genesis Evangelion</li>
+                            <li>Steins;Gate</li>
+                            <li>Cyberpunk: Edgerunners</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section section-padding">
+            <div class="container">
+                <div class="contact-wrapper glass">
+                    <h2 class="section-title text-center">Establish Connection</h2>
+                    <form id="contact-form" action="https://formsubmit.co/aliahmedxdev9@gmail.com" method="POST">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" required placeholder=" ">
+                            <label for="name">Alias / Name</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" required placeholder=" ">
+                            <label for="email">Hypermedia Address (Email)</label>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" required placeholder=" "></textarea>
+                            <label for="message">Transmission Data</label>
+                        </div>
+                        <button type="submit" class="btn btn-primary neon-border-cyan w-full">Send Transmission</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2024 OtakuDeveloper. Built with Neon & Code.</p>
+            <div class="socials">
+                <a href="https://github.com/ali-hmed"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/ali-ahmed-92a4ba393/"><i class="fab fa-linkedin"></i></a>
+                <a href="https://x.com/ali_dev9"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>
